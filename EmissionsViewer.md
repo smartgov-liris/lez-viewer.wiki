@@ -37,7 +37,7 @@ The `Tiles` pane is used to customize tiles display parameters.
 A 5 level color scale will be generated from the `Minimum pollution hue` to
 `Maximum pollution hue` parameters. The `Minimum pollution hue` is used for
 un-polluted tiles. The color scale is proportionnal to the pollution value for
-the selected `pollutant` of each tile, such the the `Maximum pollution hue` is
+the selected `Pollutant` of each tile, such that the `Maximum pollution hue` is
 used for tiles that has a value equal to the maximum pollution value of the
 `Pollution Peeks` file.
 
