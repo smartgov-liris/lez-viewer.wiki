@@ -20,12 +20,12 @@ The provided examples has the following characteristics :
 - tiles:
   - tile size : 1km
   - process (*SmartGovLez*) : **EURO1** vehicles have been considered, and those concerned by the LEZ (because they needed to deliver an establishment in the LEZ) have been replaced by **EURO6** vehicles.
-- Vehicle fleet profiles :
+- Vehicle fleet profiles (**by establishment**) :
   - Default profile :
-    - 5 Light Commercial Vehicles and 5 Heavy Duty Trucks
-    - Among the 5 Heavy Duty Trucks :
+    - 50% Light Commercial Vehicles and 50% Heavy Duty Trucks
+    - Among the 50% Heavy Duty Trucks :
       - All vehicles are diesel powered
-      - 1 Articulated and 4 Rigid vehicles
+      - 20% Articulated and 80% Rigid vehicles
     - All the vehicles have a EURO1 Euro Norm.
   - Craftsmen and services :
     - EURO1 Light Weight vehicles only
