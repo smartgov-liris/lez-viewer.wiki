@@ -5,7 +5,7 @@ The tool is hosted directly at https://smartgov-liris.github.io/lez-viewer/ .
 The source code can be found on the [GitHub
 repository](https://github.com/smartgov-liris/lez-viewer).
 
-1. [Lez Editor](lez-editor)
+1. [Lez Editor](LezEditor)
    - [Input data](lez-editor#input-data)
    - [Tools](lez-editor#tools)
    - [Allowed Vehicles](lez-editor#allowed-vehicles)
