@@ -6,8 +6,8 @@ The source code can be found on the [GitHub
 repository](https://github.com/smartgov-liris/lez-viewer).
 
 1. [Lez Editor](LezEditor)
-   - [Input data](lez-editor#input-data)
-   - [Tools](lez-editor#tools)
-   - [Allowed Vehicles](lez-editor#allowed-vehicles)
-   - [Download](lez-editor#download)
-   - [Import](lez-editor#import)
+   - [Input data](LezEditor#input-data)
+   - [Tools](LezEditor#tools)
+   - [Allowed Vehicles](LezEditor#allowed-vehicles)
+   - [Download](LezEditor#download)
+   - [Import](LezEditor#import)
